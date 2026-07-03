@@ -352,12 +352,12 @@
 
   function fallSpeedAt(t){
     const tt = Math.min(t, GAME_DURATION);
-    return 95 + (300 - 95) * (tt / GAME_DURATION);
+    return 130 + (420 - 130) * (tt / GAME_DURATION);
   }
   function spawnIntervalAt(t){
     const tt = Math.min(t, GAME_DURATION - 5);
-    const base = 820 - (820 - 300) * (tt / (GAME_DURATION - 5));
-    return Math.max(base, 280);
+    const base = 680 - (680 - 250) * (tt / (GAME_DURATION - 5));
+    return Math.max(base, 230);
   }
   function currentMultiplier(){
     return 1 + Math.floor((combo > 0 ? combo - 1 : 0) / 10);
